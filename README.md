@@ -41,7 +41,8 @@ Tambahkan ikon mata di sebelah kanan kolom password. ketika ikon ditekan, ubah s
 * Codingan di file login_page.dart
 ![4](assets/4.png)
 
-* Tampilan di b2rowser
+* Tampilan di browser
+![8](assets/8.png)
 
 ### 3. Animasi Sederhana
 Gunakan widget hero pada ikon di halaman login dan registrasi. Dengan begitu,ketika berpindah halaman, ikon akan bergerak dengan animasi transisi yang lebih menarik.
